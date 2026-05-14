@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#000000" />
+  <path d="M160 140 C 160 128.95 168.95 120 180 120 C 191.05 120 200 128.95 200 140 V 236 H 312 V 140 C 312 128.95 320.95 120 332 120 C 343.05 120 352 128.95 352 140 V 372 C 352 383.05 343.05 392 332 392 C 320.95 392 312 383.05 312 372 V 276 H 200 V 372 C 200 383.05 191.05 392 180 392 C 168.95 392 160 383.05 160 372 V 140 Z" fill="url(#neon-gradient)"/>
+  <defs>
+    <linearGradient id="neon-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00FFA3" />
+      <stop offset="100%" stop-color="#00B8FF" />
+    </linearGradient>
+  </defs>
+</svg>
